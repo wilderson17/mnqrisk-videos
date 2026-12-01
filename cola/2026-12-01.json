@@ -1,0 +1,60 @@
+[
+  {
+    "id": "reel_01_stop_20_puntos",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-01_reel_01_stop_20_puntos.mp4",
+      "title": "Tu stop de 20 puntos NO cuesta $20 😬 (MNQ explicado)",
+      "description": "¿Crees que un stop de 20 puntos en MNQ te cuesta $20? Con 2 contratos son $80 y con 5 contratos, $200.\n\nEn el Micro Nasdaq (MNQ) cada tick de 0,25 vale $0,50 y cada punto vale $2 por contrato. La fórmula para saber cuánto arriesgas ANTES de entrar:\n👉 puntos × $2 × contratos\n\nEjemplos con un stop de 20 puntos:\n• 1 MNQ = $40\n• 2 MNQ = $80\n• 3 MNQ = $120\n• 5 MNQ = $200\n\n💬 Comenta TABLA y te paso la tabla de contratos para cuentas de 25k, 50k, 100k y 150k.\n📌 Guárdalo para tu próxima sesión en NinjaTrader.\n\n⚠️ Solo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #MNQ #NinjaTrader #CuentasDeFondeo #TradingEnEspañol",
+      "tags": [
+        "MNQ",
+        "micro nasdaq",
+        "NinjaTrader 8",
+        "valor del tick MNQ",
+        "stop loss futuros",
+        "cuentas de fondeo",
+        "prop firm",
+        "gestion de riesgo trading",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-01T13:34:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-01_reel_01_stop_20_puntos.mp4",
+      "caption": "¿Tu stop de 20 puntos cuesta $20? 😬 En MNQ cada punto vale $2 por contrato: con 2 MNQ son $80 y con 5 MNQ, $200. Calcula ANTES de entrar 👇 puntos × $2 × contratos. 💬 Comenta TABLA y te paso la tabla de contratos para 50k. Solo educativo. #mnq #ninjatrader #cuentasdefondeo #gestionderiesgo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Cuántos MNQ usas por operación? 👇 Comenta TABLA y te paso la tabla de contratos para tu cuenta."
+  },
+  {
+    "id": "reel_02_trailing_drawdown",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-01_reel_02_trailing_drawdown.mp4",
+      "title": "Perdí solo $500… y me CERRARON la cuenta de 50k 😰",
+      "description": "Iba -$500 desde el inicio y la cuenta de fondeo se cerró. ¿Cómo? Por el trailing drawdown.\n\nEjemplo (cuenta genérica de 50k con trailing drawdown de $2.000):\n• Empiezas en $50.000 → tu piso está en $48.000\n• Subes a $51.500 → el piso sube a $49.500… y ya no baja\n• Devuelves la ganancia y bajas a $49.500 → cuenta en violación\n\nLa lección: mira la distancia a tu piso, no tu saldo inicial. Ese es tu riesgo real.\n\n💬 Comenta PISO y te explico cómo calcularlo cada mañana.\n📌 Guárdalo antes de tu próximo challenge.\n\n⚠️ Ejemplo genérico: cada firma (Apex, Topstep, Lucid…) tiene reglas distintas y cambian. Revisa las reglas actuales de tu firma. Solo educativo, no es asesoría financiera.\n\n#Shorts #CuentasDeFondeo #MNQ #PropFirm #TradingEnEspañol",
+      "tags": [
+        "trailing drawdown",
+        "cuentas de fondeo",
+        "prop firm",
+        "cuenta de fondeo 50k",
+        "drawdown explicado",
+        "MNQ",
+        "NinjaTrader",
+        "Apex trader funding",
+        "Topstep",
+        "trading futuros principiantes"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-02T10:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-01_reel_02_trailing_drawdown.mp4",
+      "caption": "Iba -$500 y me cerraron la cuenta 😰 El trailing drawdown sube con tus ganancias y NO baja. Mira la distancia a tu piso, no tu saldo inicial. Ejemplo genérico: revisa las reglas de tu firma. 💬 Comenta PISO y te explico cómo calcularlo cada mañana. #mnq #cuentasdefondeo #propfirm #drawdown #tradingenespañol"
+    },
+    "comentario_fijado": "¿Te ha pasado? 😬 Comenta PISO y te explico cómo calcular tu piso cada mañana antes de operar."
+  }
+]
