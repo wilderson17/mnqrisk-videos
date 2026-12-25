@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-25_01_quien_arriesga_mas",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_01_quien_arriesga_mas.mp4",
+      "title": "¿Quién arriesga más: 1 MNQ o 4 MNQ? 🤔 Comenta A o B",
+      "description": "¿Quién arriesga más en MNQ: el que entra con 1 contrato o el que entra con 4? Depende del stop.\n\nLa fórmula: puntos × $2 × contratos\n• A: 1 MNQ con stop de 40 puntos = $80\n• B: 4 MNQ con stop de 10 puntos = $80\n• Si B aleja su stop a 40 puntos = $320\n\nMismo riesgo en dólares, pero un stop de 10 puntos está más cerca del precio y se toca con más facilidad.\n\n💬 Comenta A o B: ¿cuál eres tú?\n📌 Guárdalo para calcular tu riesgo antes de entrar.\n\n⚠️ Solo educativo. No es asesoría financiera. El trading de futuros tiene riesgo; con deslizamiento la pérdida real puede ser mayor.\n\n#Shorts #MNQ #NinjaTrader #GestionDeRiesgo #TradingEnEspañol",
+      "tags": [
+        "MNQ",
+        "micro nasdaq",
+        "cuantos contratos MNQ",
+        "gestion de riesgo trading",
+        "stop loss futuros",
+        "NinjaTrader 8",
+        "cuentas de fondeo",
+        "trading futuros principiantes",
+        "valor del punto MNQ",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-25T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_01_quien_arriesga_mas.mp4",
+      "caption": "¿Quién arriesga más: 1 MNQ con stop de 40 puntos o 4 MNQ con stop de 10? 🤔 Los dos arriesgan $80. La fórmula: puntos × $2 × contratos. 💬 Comenta A o B. Solo educativo. #mnq #ninjatrader #gestionderiesgo #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Eres A (1 MNQ, stop de 40) o B (4 MNQ, stop de 10)? 👇 Comenta tu letra y por qué."
+  },
+  {
+    "id": "2026-12-25_02_nq_en_vez_de_mnq",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_02_nq_en_vez_de_mnq.mp4",
+      "title": "NQ en vez de MNQ: una letra y pierdes 10 veces más 😱",
+      "description": "NQ y MNQ siguen al mismo índice, pero elegir el equivocado en NinjaTrader multiplica tu riesgo por 10.\n\nLa diferencia por 1 contrato:\n• 1 tick (0,25): MNQ $0,50 · NQ $5\n• 1 punto: MNQ $2 · NQ $20\n• Stop de 20 puntos: MNQ $40 · NQ $400\n\nAntes del clic revisa 3 cosas:\n1️⃣ Que el instrumento diga MNQ\n2️⃣ Cuántos contratos tienes puestos\n3️⃣ Cuánto vale tu stop en dólares\n\n💬 Comenta TABLA y te paso la tabla de contratos.\n📌 Guárdalo para tu próxima sesión.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #MNQ #NinjaTrader #CuentasDeFondeo #TradingEnEspañol",
+      "tags": [
+        "diferencia NQ y MNQ",
+        "MNQ",
+        "NQ futuros",
+        "micro nasdaq",
+        "NinjaTrader 8",
+        "valor del punto NQ",
+        "errores de principiante trading",
+        "cuentas de fondeo",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-25T13:34:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_02_nq_en_vez_de_mnq.mp4",
+      "caption": "Una letra le costó 10 veces más 😱 Quería MNQ y abrió NQ: el mismo stop de 20 puntos pasa de $40 a $400. Antes del clic: instrumento, cantidad y stop. 💬 Comenta TABLA y te paso la tabla de contratos. Solo educativo. #mnq #ninjatrader #nasdaq #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Alguna vez abriste el instrumento equivocado? 😅 Cuéntalo aquí, o comenta TABLA y te paso la tabla de contratos."
+  },
+  {
+    "id": "2026-12-25_03_stop_limit_no_te_saco",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_03_stop_limit_no_te_saco.mp4",
+      "title": "Puso su stop y NO lo sacó 😳 Stop Limit vs Stop Market",
+      "description": "Stop Limit o Stop Market en NinjaTrader 8: elegir mal puede dejarte dentro de una operación perdedora aunque tengas stop.\n\nEl ejemplo (2 MNQ):\n• Plan: stop a 20 puntos × $2 × 2 = $80\n• El precio salta el límite y la orden no se ejecuta\n• 60 puntos en contra × $2 × 2 = $240\n\nLa diferencia:\n🟢 Stop Market: prioriza salir. El precio puede variar (deslizamiento)\n🔴 Stop Limit: prioriza el precio. Si el mercado lo salta, puedes seguir adentro\n\nDónde verlo: Control Center → Orders → tipo de orden.\n\n💬 Comenta Market o Limit: ¿cuál usas?\n📌 Guárdalo y revisa tu stop antes de la próxima sesión.\n\n⚠️ Ejemplo educativo. Ninguna orden garantiza el precio de salida. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #NinjaTrader #MNQ #StopLoss #TradingEnEspañol",
+      "tags": [
+        "stop limit vs stop market",
+        "NinjaTrader 8",
+        "tipos de ordenes trading",
+        "stop loss no se ejecuto",
+        "MNQ",
+        "deslizamiento trading",
+        "stop loss futuros",
+        "NinjaTrader tutorial español",
+        "cuentas de fondeo",
+        "trading futuros principiantes"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-26T10:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-25_2026-12-25_03_stop_limit_no_te_saco.mp4",
+      "caption": "Puso su stop y NO lo sacó 😳 Era un Stop Limit: el precio saltó su límite y pasó de -$80 a -$240 con 2 MNQ. Revisa el tuyo en NinjaTrader: Control Center, Orders, tipo de orden. 💬 ¿Market o Limit? Solo educativo. #mnq #ninjatrader #stoploss #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Tu stop es Market o Limit? 👇 Míralo en Control Center → Orders (tipo de orden) y comenta cuál tenías."
+  }
+]
