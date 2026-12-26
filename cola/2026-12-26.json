@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-26_01_orden_huerfana",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_01_orden_huerfana.mp4",
+      "title": "Cerró su trade y se abrió otro SOLO 😳 NinjaTrader",
+      "description": "Cerraste tu trade en NinjaTrader 8, pero ¿cancelaste el stop? Si era una orden suelta, puede seguir viva y abrirte otra posición.\n\nEl ejemplo (2 MNQ):\n• Cierra a mano con +15 puntos × $2 × 2 = +$60\n• El stop de venta queda activo sin posición: una orden huérfana\n• El precio baja, lo toca y vende 2: queda en corto\n• El precio sube 30 puntos × $2 × 2 = -$120\n\nAl cerrar, revisa: Control Center → Orders → cancela lo que siga activo.\n\nEn un grupo OCO, si una orden se ejecuta se cancela la otra; una orden suelta sigue activa.\n\n💬 Comenta ORDEN si te ha pasado.\n📌 Guárdalo para tu próxima sesión.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #NinjaTrader #MNQ #Futuros #TradingEnEspañol",
+      "tags": [
+        "NinjaTrader 8",
+        "orden huerfana trading",
+        "cancelar ordenes NinjaTrader",
+        "orden OCO",
+        "MNQ",
+        "stop loss futuros",
+        "NinjaTrader tutorial español",
+        "errores de principiante trading",
+        "control center NinjaTrader",
+        "trading futuros principiantes"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-29T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_01_orden_huerfana.mp4",
+      "caption": "Cerró su trade y se abrió otro solo 😳 Su stop era una orden suelta y siguió viva: ganó $60 y luego perdió $120 con 2 MNQ. Al cerrar: Control Center, Orders, cancela lo que quede. 💬 Comenta ORDEN si te ha pasado. Solo educativo. #mnq #ninjatrader #stoploss #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Te ha quedado una orden viva después de cerrar? 👇 Comenta ORDEN. Y revisa ahora: Control Center → Orders."
+  },
+  {
+    "id": "2026-12-26_02_quien_lo_hizo_mal",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_02_quien_lo_hizo_mal.mp4",
+      "title": "Los dos ganaron $100… ¿quién lo hizo MAL? 🤔 MNQ",
+      "description": "Dos traders de MNQ ganan lo mismo: $100. Uno respetó su stop loss y el otro lo quitó. El resultado se ve igual; el riesgo, no.\n\nEl ejemplo (2 MNQ, 25 puntos a favor = $100):\n• A: stop de 15 puntos × $2 × 2 = $60 de riesgo\n• B: sin stop, aguantó 100 puntos en contra × $2 × 2 = $400\n\nSi los dos pierden el siguiente trade:\n🟢 A: +$100 - $60 = +$40\n🔴 B: +$100 - $400 = -$300\n\nB necesita 4 ganadores de $100 para tapar un perdedor.\n\n💬 Comenta STOP si alguna vez lo quitaste.\n📌 Guárdalo para el día que quieras mover tu stop.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo; con deslizamiento la pérdida real puede ser mayor.\n\n#Shorts #MNQ #StopLoss #GestionDeRiesgo #TradingEnEspañol",
+      "tags": [
+        "stop loss",
+        "quitar el stop loss",
+        "gestion de riesgo trading",
+        "MNQ",
+        "riesgo beneficio trading",
+        "psicologia del trading",
+        "NinjaTrader 8",
+        "cuentas de fondeo",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-30T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_02_quien_lo_hizo_mal.mp4",
+      "caption": "Los dos ganaron $100… ¿quién lo hizo mal? 🤔 A arriesgó $60. B quitó el stop y expuso $400. Un trade perdedor después: A +$40, B -$300. 💬 Comenta STOP si alguna vez lo quitaste. Solo educativo. #mnq #stoploss #gestionderiesgo #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "Con sinceridad 👇 ¿alguna vez quitaste el stop y te salvaste? Comenta STOP."
+  },
+  {
+    "id": "2026-12-26_03_cinco_perdidas_seguidas",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_03_cinco_perdidas_seguidas.mp4",
+      "title": "5 pérdidas seguidas NO es mala suerte 😳 Mira el 81%",
+      "description": "¿5 pérdidas seguidas en trading? Si aciertas la mitad de tus trades, la probabilidad de ver esa racha en 100 trades es del 81%.\n\nProbabilidad de al menos una racha de 5 pérdidas (50% de acierto, trades independientes):\n• En 20 trades: 25%\n• En 50 trades: 55%\n• En 100 trades: 81%\n\nLo que cuesta la racha en MNQ con stop de 20 puntos:\n🟢 2 contratos: $80 × 5 = $400\n🔴 10 contratos: $400 × 5 = $2.000\n\nLa prueba del 5: antes de entrar, multiplica tu riesgo por 5. ¿Tu cuenta lo aguanta?\n\n💬 Comenta cuál fue tu peor racha.\n📌 Guárdalo para calcular tus contratos.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Cuenta de ejemplo: revisa las reglas de tu firma.\n\n#Shorts #MNQ #GestionDeRiesgo #CuentasDeFondeo #TradingEnEspañol",
+      "tags": [
+        "racha de perdidas trading",
+        "perdidas seguidas trading",
+        "probabilidad trading",
+        "gestion de riesgo trading",
+        "cuantos contratos MNQ",
+        "MNQ",
+        "cuentas de fondeo",
+        "psicologia del trading",
+        "trading futuros principiantes",
+        "NinjaTrader 8"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2026-12-31T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-26_2026-12-26_03_cinco_perdidas_seguidas.mp4",
+      "caption": "5 pérdidas seguidas NO es mala suerte 😳 Si aciertas la mitad, en 100 trades la probabilidad es 81%. Con 2 MNQ y stop de 20 puntos cuesta $400; con 10 MNQ, $2.000. 💬 ¿Tu peor racha? Comenta el número. Solo educativo. #mnq #gestionderiesgo #trading #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Cuántas pérdidas seguidas fue tu peor racha? 👇 Comenta el número. Y haz la prueba del 5: tu riesgo × 5."
+  }
+]
