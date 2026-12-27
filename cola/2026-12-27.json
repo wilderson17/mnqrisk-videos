@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-27_01_misma_ruptura",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_01_misma_ruptura.mp4",
+      "title": "Misma ruptura: uno perdió $80 y el otro $0 😳 ¿A o B?",
+      "description": "Dos traders ven la misma ruptura en MNQ. Uno entra apenas cruza la línea y el otro espera el cierre de la vela de 5 minutos.\n\nEl ejemplo (2 MNQ, stop de 20 puntos):\n🔴 A entra al cruce, el precio se devuelve: 20 × $2 × 2 = -$80\n🟢 B espera el cierre: la vela cerró adentro del rango, no entra = $0\n\nEsperar también tiene un costo: entrar 10 puntos después son 10 × $2 × 2 = $40 menos si el trade sale bien. Y una vela que cierra afuera también puede fallar.\n\nEn NinjaTrader 8: clic derecho en el gráfico → Indicators → Bar Timer. Te muestra cuánto falta para que cierre la vela.\n\n💬 Comenta A o B: ¿cuál eres tú?\n📌 Guárdalo para la próxima apertura.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #MNQ #NinjaTrader #RangoDeApertura #TradingEnEspañol",
+      "tags": [
+        "ruptura falsa trading",
+        "rango de apertura",
+        "opening range breakout",
+        "MNQ",
+        "NinjaTrader 8",
+        "bar timer NinjaTrader",
+        "cierre de vela",
+        "trading futuros principiantes",
+        "stop loss futuros",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-01T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_01_misma_ruptura.mp4",
+      "caption": "Misma ruptura: uno perdió $80 y el otro $0 😳 A entró apenas cruzó la línea. B esperó el cierre de la vela de 5 minutos. Esperar también cuesta: 10 puntos tarde son $40 con 2 MNQ. 💬 ¿Eres A o B? Solo educativo. #mnq #ninjatrader #rangodeapertura #cuentasdefondeo #tradingenespañol"
+    },
+    "comentario_fijado": "¿Eres A (entro ya) o B (espero el cierre)? 👇 Comenta tu letra y por qué."
+  },
+  {
+    "id": "2026-12-27_02_cinco_mil_dolares",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_02_cinco_mil_dolares.mp4",
+      "title": "Con $5.000 en 5 NQ aguantas 50 puntos 😱 (1 MNQ: 2.500)",
+      "description": "¿Cuántos puntos aguanta una cuenta de $5.000 en futuros del Nasdaq? Depende del contrato: NQ o MNQ.\n\nSaldo ÷ lo que vale cada punto:\n🟢 1 MNQ = $2 por punto → 2.500 puntos\n🟡 1 NQ = $20 por punto → 250 puntos\n🔴 5 NQ = $100 por punto → 50 puntos\n\nEs el cálculo hasta quedar en cero. En la práctica el bróker suele cerrar la posición antes, y el margen que pide cada bróker cambia.\n\nQue la plataforma te deje abrir 5 contratos no significa que tu cuenta los aguante.\n\n💬 Comenta TABLA y te paso la tabla de contratos.\n🎁 Tabla GRATIS: https://salamancaw.gumroad.com/l/czfqah\n📌 Guárdalo para calcular tu tamaño.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #MNQ #NQ #GestionDeRiesgo #TradingEnEspañol",
+      "tags": [
+        "cuantos contratos MNQ",
+        "NQ vs MNQ",
+        "apalancamiento futuros",
+        "margen futuros nasdaq",
+        "cuenta de 5000 dolares trading",
+        "gestion de riesgo trading",
+        "valor del punto NQ",
+        "micro nasdaq",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-02T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_02_cinco_mil_dolares.mp4",
+      "caption": "Con $5.000 en 5 NQ aguantas 50 puntos 😱 Con 1 MNQ, 2.500. La cuenta: saldo ÷ lo que vale cada punto. Que te deje abrirlos no significa que los aguantes. 💬 Comenta TABLA. Solo educativo. #mnq #nasdaq #gestionderiesgo #ninjatrader #tradingenespañol"
+    },
+    "comentario_fijado": "🎁 ¿Cuántos contratos usas tú? 👇 Comenta TABLA y te paso la tabla gratis de contratos MNQ."
+  },
+  {
+    "id": "2026-12-27_03_cobro_y_perdio",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_03_cobro_y_perdio.mp4",
+      "title": "Cobró $1.000 de fondeo… y PERDIÓ $200 😳 Haz esta cuenta",
+      "description": "Cobró un retiro de $1.000 de su cuenta de fondeo y aun así va perdiendo. ¿Cómo? No sumó lo que pagó para llegar ahí.\n\nEl ejemplo (precios inventados para explicar la cuenta):\n• 6 evaluaciones × $150 = $900\n• 2 reinicios × $75 = $150\n• 1 activación = $150\n• Total pagado: $1.200\n\nCobrado $1.000 - pagado $1.200 = -$200\n\nLa regla: tu número real es cobrado menos pagado. Anota cada pago y ponte un tope antes de empezar, por ejemplo 3 intentos × $150 = $450.\n\n💬 Comenta cuánto llevas pagado en evaluaciones.\n📌 Guárdalo antes de comprar otra cuenta.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Los precios y las reglas cambian: revisa los de tu firma.\n\n#Shorts #CuentasDeFondeo #PropFirm #MNQ #TradingEnEspañol",
+      "tags": [
+        "cuentas de fondeo",
+        "prop firm futuros",
+        "cuanto cuesta una cuenta de fondeo",
+        "evaluacion de fondeo",
+        "retiro cuenta de fondeo",
+        "payout prop firm",
+        "reset cuenta de fondeo",
+        "MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-03T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-27_2026-12-27_03_cobro_y_perdio.mp4",
+      "caption": "Cobró $1.000 de fondeo y PERDIÓ $200 😳 Pagó 6 evaluaciones, 2 reinicios y 1 activación: $1.200 (precios de ejemplo). Tu número real es cobrado menos pagado. 💬 ¿Cuánto llevas pagado? Comenta el número. Solo educativo. #cuentasdefondeo #propfirm #mnq #trading #tradingenespañol"
+    },
+    "comentario_fijado": "Con sinceridad 👇 ¿cuánto llevas pagado en evaluaciones? Comenta el número (y cuánto has cobrado)."
+  }
+]
