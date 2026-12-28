@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-28_01_escalera",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_01_escalera.mp4",
+      "title": "Ganó 4 de 5 y terminó PERDIENDO 😳 ¿Trader A o B?",
+      "description": "Ganar muchas operaciones en MNQ no significa ganar dinero. Mira a estos dos traders, los dos con 2 MNQ y 5 operaciones.\n\n🔴 Trader A: gana 4 de 5\n• 4 ganadas de 10 puntos = 4 × $40 = +$160\n• 1 pérdida sin stop de 50 puntos = -$200\n• Total: -$40\n\n🟢 Trader B: gana 2 de 5\n• 2 ganadas de 40 puntos = 2 × $160 = +$320\n• 3 pérdidas con stop de 20 puntos = 3 × $80 = -$240\n• Total: +$80\n\nLa idea: no mires solo cuántas ganas; mira cuánto ganas y cuánto pierdes en cada una. Son 5 operaciones de ejemplo, sin comisiones: no demuestran que un método funcione.\n\n💬 Comenta A o B: ¿cuál eres tú?\n📌 Guárdalo y revisa tus últimas 5 operaciones.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #MNQ #GestionDeRiesgo #NinjaTrader #TradingEnEspañol",
+      "tags": [
+        "porcentaje de acierto trading",
+        "riesgo beneficio trading",
+        "MNQ",
+        "stop loss futuros",
+        "gestion de riesgo trading",
+        "trading futuros principiantes",
+        "win rate trading",
+        "psicotrading",
+        "micro nasdaq",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-04T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_01_escalera.mp4",
+      "caption": "Ganó 4 de 5 y terminó PERDIENDO 😳 A gana $40 cuatro veces y pierde $200 en una sin stop: -$40. B gana solo 2 de 5, pero frena cada caída en $80: +$80. 💬 ¿Eres A o B? Solo educativo. #mnq #gestionderiesgo #stoploss #psicotrading #tradingenespañol"
+    },
+    "comentario_fijado": "Revisa tus últimas 5 operaciones 👇 ¿Eres A (muchas ganadas chicas y una caída grande) o B (pérdidas frenadas)?"
+  },
+  {
+    "id": "2026-12-28_02_cinco_vidas",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_02_cinco_vidas.mp4",
+      "title": "Misma cuenta: 5 vidas o 2 vidas 🎮 ¿Cuántas tienes tú?",
+      "description": "Tu límite de pérdida diaria en MNQ funciona como las vidas de un videojuego: depende de cuántos contratos abras.\n\nEl ejemplo (límite de $400 al día y stop de 20 puntos):\n♥ 1 MNQ = $40 por stop → 10 vidas\n♥ 2 MNQ = $80 por stop → 5 vidas\n♥ 5 MNQ = $200 por stop → 2 vidas\n♥ 10 MNQ = $400 por stop → 1 vida\n\nLa fórmula: límite del día ÷ costo de tu stop = vidas.\nCosto del stop = puntos × $2 × contratos.\n\nLas comisiones y el deslizamiento también restan, así que en la práctica tienes un poco menos. Y no hace falta gastarlas todas.\n\n💬 Comenta con cuántas vidas operas tú.\n📌 Guárdalo para calcularlo antes de abrir.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. El límite de $400 es inventado: revisa las reglas de tu firma.\n\n#Shorts #MNQ #CuentasDeFondeo #GestionDeRiesgo #TradingEnEspañol",
+      "tags": [
+        "limite de perdida diaria",
+        "cuantos contratos MNQ",
+        "cuentas de fondeo",
+        "daily loss limit",
+        "gestion de riesgo trading",
+        "stop loss futuros",
+        "MNQ",
+        "trading futuros principiantes",
+        "micro nasdaq",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-05T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_02_cinco_vidas.mp4",
+      "caption": "Misma cuenta: 5 vidas o 2 🎮 Con un límite de $400 al día y stop de 20 puntos, 2 MNQ te dan 5 fallos. 5 MNQ, solo 2. Fórmula: límite ÷ costo del stop. 💬 ¿Con cuántas vidas operas? Comenta tu número. Solo educativo. #mnq #cuentasdefondeo #gestionderiesgo #ninjatrader #tradingenespañol"
+    },
+    "comentario_fijado": "🎮 Haz tu cuenta: límite del día ÷ (puntos de stop × $2 × contratos). ¿Cuántas vidas te salen? 👇"
+  },
+  {
+    "id": "2026-12-28_03_cuenta_equivocada",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_03_cuenta_equivocada.mp4",
+      "title": "Creía que practicaba… y era su cuenta REAL 😱 NinjaTrader 8",
+      "description": "Operar en la cuenta equivocada en NinjaTrader 8: creías que era práctica y era dinero real. Se evita mirando una casilla.\n\nEl ejemplo:\n• 2 MNQ, 40 puntos en contra\n• 40 × $2 × 2 = -$160 en la cuenta real\n\nCómo revisarlo en NinjaTrader 8:\n1️⃣ Abre Chart Trader en tu gráfico\n2️⃣ Busca la casilla Account\n3️⃣ Sim101 es la cuenta de simulación; si ves otro nombre, comprueba cuál es antes de operar (las cuentas de evaluación tienen su propio nombre)\n\nAntes del primer clic lee 3 cosas: cuenta, contrato (MNQ, no NQ) y cantidad.\n\n💬 ¿Te ha pasado? Comenta SÍ o NO.\n📌 Guárdalo como lista de antes de operar.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #NinjaTrader #MNQ #NinjaTrader8 #TradingEnEspañol",
+      "tags": [
+        "NinjaTrader 8",
+        "NinjaTrader tutorial español",
+        "Sim101",
+        "cuenta simulada NinjaTrader",
+        "Chart Trader NinjaTrader",
+        "cuenta demo futuros",
+        "errores de principiante trading",
+        "MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-06T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-28_2026-12-28_03_cuenta_equivocada.mp4",
+      "caption": "Creía que practicaba y era su cuenta REAL 😱 2 MNQ, 40 puntos en contra: -$160 de verdad. En NinjaTrader 8 abre Chart Trader y mira la casilla Account: Sim101 es la de práctica. 💬 ¿Te ha pasado? Comenta SÍ o NO. Solo educativo. #ninjatrader #ninjatrader8 #mnq #futuros #tradingenespañol"
+    },
+    "comentario_fijado": "¿Te ha pasado operar en la cuenta equivocada? 👇 Comenta SÍ o NO (y cuánto te costó)."
+  }
+]
