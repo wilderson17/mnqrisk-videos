@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-29_01_ticks_no_puntos",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_01_ticks_no_puntos.mp4",
+      "title": "Puso 20 en su stop y eran 5 puntos 😳 NinjaTrader 8 ATM",
+      "description": "El stop de tu ATM Strategy en NinjaTrader 8 puede estar en ticks, no en puntos. En MNQ la diferencia es de 4 a 1.\n\nEl ejemplo (2 MNQ):\n🔴 Escribes 20 ticks = 5 puntos → 5 × $2 × 2 = $20 de riesgo, y te saca cualquier movimiento pequeño\n🟢 Querías 20 puntos = 80 ticks → 20 × $2 × 2 = $80 de riesgo\n\nLa fórmula: puntos × 4 = ticks\n• 10 puntos = 40 ticks\n• 20 puntos = 80 ticks\n• 30 puntos = 120 ticks\n\nUn stop más lejos también arriesga más dinero: decide primero cuánto puedes perder.\n\nCómo revisarlo: Chart Trader → edita tu ATM Strategy → mira la unidad del stop. Pruébalo primero en Sim101 y comprueba dónde queda la línea.\n\n💬 Comenta ATM si te ha pasado.\n📌 Guárdalo para configurar tu próxima plantilla.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo.\n\n#Shorts #NinjaTrader #MNQ #NinjaTrader8 #TradingEnEspañol",
+      "tags": [
+        "NinjaTrader 8",
+        "ATM Strategy NinjaTrader",
+        "ticks y puntos MNQ",
+        "cuanto vale un tick MNQ",
+        "stop loss NinjaTrader",
+        "NinjaTrader tutorial español",
+        "Chart Trader NinjaTrader",
+        "MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-07T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_01_ticks_no_puntos.mp4",
+      "caption": "Puso 20 en su stop y eran 5 puntos 😳 El 20 eran ticks: en MNQ, 4 ticks = 1 punto. ¿Quieres 20 puntos? Escribe 80 (con 2 MNQ arriesgas $80). 💬 Comenta ATM si te ha pasado. Solo educativo. #ninjatrader #ninjatrader8 #mnq #stoploss #tradingenespañol"
+    },
+    "comentario_fijado": "Puntos × 4 = ticks 👇 ¿Tu ATM está en ticks o en puntos? Comenta ATM."
+  },
+  {
+    "id": "2026-12-29_02_numero_redondo",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_02_numero_redondo.mp4",
+      "title": "Mismo trade: -$80 o +$160 😳 El stop en número redondo",
+      "description": "Poner el stop de MNQ justo en un número redondo puede sacarte por muy poco. Mira el mismo trade con dos stops.\n\nEl ejemplo (compra en 25.020 con 2 MNQ, el precio baja a 24.997 y luego sube a 25.060):\n🔴 Wil A, stop en 25.000: 20 × $2 × 2 = -$80\n🟢 Wil B, stop en 24.994: no lo toca. 40 × $2 × 2 = +$160\n\n¿Por qué pasa? Mucha gente pone sus órdenes en números redondos, y el precio puede cruzarlos un momento.\n\nEl otro lado: Wil B arriesga 26 puntos = $104, o sea $24 más. Si el precio sigue bajando, pierde más que Wil A. Alejar el stop no garantiza nada.\n\nLa regla: si tu stop cae en número redondo, déjale unos puntos y recalcula el riesgo ANTES de entrar.\n\n💬 ¿Eres A o B? Comenta tu letra.\n📌 Guárdalo para tu próximo stop.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Precios inventados para el ejemplo.\n\n#Shorts #MNQ #StopLoss #NinjaTrader #TradingEnEspañol",
+      "tags": [
+        "donde poner el stop loss",
+        "numeros redondos trading",
+        "stop loss futuros",
+        "MNQ",
+        "barrida de stops",
+        "gestion de riesgo trading",
+        "niveles psicologicos trading",
+        "micro nasdaq",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-08T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_02_numero_redondo.mp4",
+      "caption": "Mismo trade: -$80 o +$160 😳 A puso el stop en 25.000. B, 6 puntos más abajo. El precio tocó 24.997 y rebotó. Ojo: B arriesga $24 más si sale mal. 💬 ¿Eres A o B? Solo educativo. #mnq #stoploss #ninjatrader #gestionderiesgo #tradingenespañol"
+    },
+    "comentario_fijado": "Mira tu último stop 👇 ¿estaba en número redondo (A) o no (B)?"
+  },
+  {
+    "id": "2026-12-29_03_el_peaje",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_03_el_peaje.mp4",
+      "title": "Ganó 20 de 20 y PERDIÓ $10 😳 La comisión en MNQ",
+      "description": "Puedes ganar todas tus operaciones de MNQ y aun así perder dinero. La culpa es del peaje: la comisión.\n\nEl ejemplo (1 MNQ, comisión inventada de $1,50 por entrar y salir):\n• 20 ganadas de 2 ticks = 20 × $1 = +$20\n• 20 comisiones = 20 × $1,50 = -$30\n• Total: -$10\n\nLo que te queda por operación ganada:\n🔴 2 ticks ($1) → -$0,50\n🟡 4 ticks ($2) → +$0,50\n🟢 10 puntos ($20) → +$18,50\n\nLa fórmula: comisión ÷ $0,50 = ticks para quedar en cero. Aquí, 3 ticks.\n\nUn objetivo más lejos no es gratis: se cumple menos veces.\n\n💬 Comenta cuánto pagas tú por operación.\n📌 Guárdalo y revisa tu próximo estado de cuenta.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Las comisiones y tasas cambian según tu bróker o firma: revisa las tuyas.\n\n#Shorts #MNQ #Scalping #NinjaTrader #TradingEnEspañol",
+      "tags": [
+        "comision MNQ",
+        "comisiones futuros",
+        "scalping MNQ",
+        "scalping nasdaq",
+        "cuanto vale un tick MNQ",
+        "NinjaTrader comisiones",
+        "gestion de riesgo trading",
+        "micro nasdaq",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-09T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-29_2026-12-29_03_el_peaje.mp4",
+      "caption": "Ganó 20 de 20 y PERDIÓ $10 😳 Cada ganada le dejaba $1, pero pagaba $1,50 de comisión (ejemplo). Fórmula: comisión ÷ $0,50 = ticks para quedar en cero. 💬 ¿Cuánto pagas tú? Comenta el número. Solo educativo. #mnq #scalping #ninjatrader #futuros #tradingenespañol"
+    },
+    "comentario_fijado": "Busca tu comisión por entrar y salir 👇 ¿cuánto pagas por 1 MNQ? Comenta el número."
+  }
+]
