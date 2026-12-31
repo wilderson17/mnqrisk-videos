@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2026-12-31_01_el_taximetro",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_01_el_taximetro.mp4",
+      "title": "Ganaba $40 y se salió: su plan era $160 🚕 NinjaTrader 8",
+      "description": "Ver tu P&L en dólares en NinjaTrader 8 puede sacarte del trade antes de tiempo. Es como bajarte del taxi por mirar el taxímetro.\n\nEl ejemplo (2 MNQ):\n• Stop: 20 puntos × $2 × 2 = $80\n• Objetivo: 40 puntos × $2 × 2 = $160\n• Se salió a los 10 puntos: 10 × $2 × 2 = $40\n\nEl ajuste: en Chart Trader, haz clic sobre el P&L de tu posición hasta que salga en puntos. Si en tu versión no cambia, búscalo en las propiedades de Chart Trader.\n\nAguantar no garantiza nada: el precio también puede devolverse y tocar el stop. Por eso el stop va siempre puesto.\n\n💬 Comenta: ¿miras puntos o dólares?\n📌 Guárdalo y pruébalo primero en Sim101.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Sin comisiones.\n\n#Shorts #NinjaTrader #MNQ #Psicotrading #TradingEnEspañol",
+      "tags": [
+        "NinjaTrader 8",
+        "Chart Trader NinjaTrader",
+        "NinjaTrader tutorial español",
+        "psicotrading",
+        "cerrar trade antes de tiempo",
+        "miedo en el trading",
+        "puntos y ticks MNQ",
+        "MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-10T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_01_el_taximetro.mp4",
+      "caption": "Ganaba $40 y se salió 🚕 Su plan era $160. Miraba los dólares como quien mira el taxímetro. Prueba a ver tu P&L en puntos: 10 de 40. Ojo: aguantar no garantiza nada, el stop va siempre. 💬 ¿Puntos o dólares? Solo educativo. #ninjatrader #ninjatrader8 #mnq #psicotrading #tradingenespañol"
+    },
+    "comentario_fijado": "🚕 ¿Tú qué miras durante el trade: puntos o dólares? 👇 Comenta cuál y si te ha sacado antes de tiempo."
+  },
+  {
+    "id": "2026-12-31_02_bateria_96",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_02_bateria_96.mp4",
+      "title": "Tu cuenta de $50.000 en realidad es de $2.000 🔋 Fondeo",
+      "description": "Una cuenta de fondeo de $50.000 no te deja perder $50.000. Es como un celular que se apaga cuando la batería llega al 96%.\n\nCuenta de ejemplo: saldo $50.000, se cierra en $48.000. Tu colchón real es de $2.000.\n\nCuántas pérdidas seguidas aguantas (colchón ÷ riesgo por trade):\n🔴 $500 (el 1% de $50.000) → 4\n🟡 $200 → 10\n🟢 $80 → 25\n\n$80 son 2 MNQ con stop de 20 puntos: 20 × $2 × 2.\n\nSi tu cuenta tiene drawdown trailing, el piso sube con tus ganancias y el colchón cambia: haz la cuenta cada mañana.\n\n💬 Comenta cuántos fallos aguanta la tuya.\n📌 Guárdalo antes de elegir tus contratos.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Cuenta inventada para el ejemplo, sin comisiones. Revisa las reglas de tu firma.\n\n#Shorts #CuentasDeFondeo #MNQ #GestionDeRiesgo #TradingEnEspañol",
+      "tags": [
+        "cuentas de fondeo",
+        "cuenta de fondeo 50k",
+        "drawdown cuenta de fondeo",
+        "cuanto arriesgar por trade",
+        "regla del 1% trading",
+        "gestion de riesgo trading",
+        "prop firm futuros",
+        "cuantos contratos MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-11T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_02_bateria_96.mp4",
+      "caption": "Tu cuenta de $50.000 en realidad es de $2.000 🔋 Es un celular que se apaga al 96%. Si arriesgas $500 por trade, aguantas 4 fallos. Con $80, 25. Cuenta: colchón ÷ riesgo. 💬 ¿Cuántos aguanta la tuya? Solo educativo. #cuentasdefondeo #propfirm #mnq #gestionderiesgo #tradingenespañol"
+    },
+    "comentario_fijado": "🔋 Tu colchón ÷ lo que arriesgas por trade = fallos que aguantas. ¿Qué número te sale? 👇"
+  },
+  {
+    "id": "2026-12-31_03_piso_fijo_o_sube",
+    "youtube": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_03_piso_fijo_o_sube.mp4",
+      "title": "¿Piso fijo de $1.500 o trailing de $2.000? 🤔 Fondeo",
+      "description": "Drawdown fijo o trailing en una cuenta de fondeo: el que suena más seguro no siempre aguanta más.\n\nDos cuentas de ejemplo de $50.000:\n🔵 Fijo de $1.500: el piso se queda en $48.500\n🟡 Trailing de $2.000: el piso empieza en $48.000 y sube con tu saldo más alto\n\nHistoria 1: pierde $1.600 (saldo $48.400)\n• Fijo: cerrada\n• Trailing: viva, le quedan $400\n\nHistoria 2: gana $1.500 (saldo $51.500, el piso trailing sube a $49.500) y devuelve $2.100 (saldo $49.400)\n• Fijo: viva, le quedan $900\n• Trailing: cerrada\n\nAntes de pagar, pregunta: ¿el piso es fijo o sube?, ¿hasta dónde sube?, ¿se mueve durante el día o al cierre?\n\n💬 Comenta PISO y cuál eliges.\n📌 Guárdalo antes de comprar tu evaluación.\n\n⚠️ Ejemplo educativo. No es asesoría financiera. El trading de futuros tiene riesgo. Cifras inventadas para el ejemplo. Revisa las reglas de tu firma.\n\n#Shorts #CuentasDeFondeo #Drawdown #PropFirm #TradingEnEspañol",
+      "tags": [
+        "trailing drawdown",
+        "drawdown fijo",
+        "static drawdown",
+        "cuentas de fondeo",
+        "prop firm futuros",
+        "que es el drawdown",
+        "evaluacion de fondeo",
+        "MNQ",
+        "trading futuros principiantes",
+        "trading en español"
+      ],
+      "category_id": "27",
+      "made_for_kids": false,
+      "privacy_status": "private",
+      "publish_at": "2027-01-12T12:04:00-05:00"
+    },
+    "tiktok": {
+      "video_url": "https://raw.githubusercontent.com/wilderson17/mnqrisk-videos/main/videos/2026-12-31_2026-12-31_03_piso_fijo_o_sube.mp4",
+      "caption": "¿Piso fijo de $1.500 o trailing de $2.000? 🤔 Si empiezas perdiendo $1.600, cae la fija. Si ganas $1.500 y devuelves $2.100, cae la trailing. Cifras de ejemplo. 💬 Comenta PISO y cuál eliges. Solo educativo. #cuentasdefondeo #trailingdrawdown #propfirm #mnq #tradingenespañol"
+    },
+    "comentario_fijado": "🤔 ¿Fijo o trailing? 👇 Comenta PISO y cuál eliges (y revisa si el piso de tu firma sube durante el día o al cierre)."
+  }
+]
